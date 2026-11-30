@@ -1,6 +1,6 @@
 on:
   push:
-    branches: [main]
+    branches: [main, feat/native-assets-build-hook]
 
 name: Precompile Binaries
 env:
